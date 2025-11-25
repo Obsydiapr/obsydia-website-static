@@ -36,7 +36,7 @@
         return;
       }
 
-      const to = 'obsydiapr@gmail.com';
+      const to = 'info@obsydiapr.com';
       const subject = `Website inquiry: ${data.name}`;
       const body = [
         `Name: ${data.name}`,
