@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!--
+      Obsydia — Single-page static site for GitHub Pages
+      Tech-forward, dark theme with subtle animated accents.
+    -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Obsydia — Veteran-Owned IT Consulting for Steady Systems</title>
+    <meta name="description" content="Obsydia is a veteran-owned IT consultancy that reads the signals—fragile runbooks, recurring alerts, looming audits—and steadies security, cloud, and operations." />
+    <meta name="keywords" content="Obsydia, veteran-owned IT consulting, cybersecurity, systems engineering, automation, cloud, managed services" />
+    <meta name="author" content="Obsydia" />
+    <meta name="theme-color" content="#0b0b14" />
+
+    <!-- Open Graph / Twitter -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Obsydia — Veteran-Owned IT Consulting for Steady Systems" />
+    <meta property="og:description" content="Veteran-owned IT consulting that turns signals—alerts, audits, and fragile runbooks—into calm, resilient systems." />
+    <meta property="og:image" content="https://obsydiapr.github.io/obsydia-website-static/assets/og-image.svg" />
+    <meta property="og:url" content="https://obsydiapr.github.io/obsydia-website-static/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Obsydia" />
+    <meta name="twitter:description" content="Securing Tomorrow’s Systems, Today." />
+    <meta name="twitter:image" content="https://obsydiapr.github.io/obsydia-website-static/assets/og-image.svg" />
+
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+
+    <link rel="preload" href="style.css" as="style" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <noscript>
+      <div class="noscript">This site looks better with JavaScript enabled. Animations and form handling are reduced.</div>
+    </noscript>
+
+    <!-- Background animated layers -->
+    <div class="bg fx-orb"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Obsydia home">
+        <!-- Use provided logo (PNG). Fallback to SVG placeholder if missing. -->
+        <img src="assets/obsydia.png" onerror="this.onerror=null;this.src='assets/logo.svg'" alt="Obsydia logo" class="brand-mark" loading="eager" decoding="async" />
+        <span class="brand-word">OBSYDIA</span>
+      </a>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#tools">Tools</a>
+        <a href="#contact" class="btn btn-primary">Contact</a>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <main id="home" class="hero">
+      <section class="container">
+        <img class="hero-logo reveal" src="assets/obsydia.png" onerror="this.onerror=null;this.src='assets/logo.svg'" alt="Obsydia logo" width="120" height="120" />
+        <div class="pill reveal">Veteran-owned · Calm, security-first IT consulting</div>
+        <h1 class="title reveal">You already know what feels fragile. We steady it.</h1>
+        <p class="subtitle reveal">
+          Obsydia is a veteran-owned IT consultancy that reads the signals you keep noticing—recurring alerts,
+          fragile handoffs, audits on the horizon—and turns them into steady security, reliable operations, and
+          cloud footing you can trust.
+        </p>
+        <div class="cta reveal">
+          <a href="mailto:obsydiapr@gmail.com?subject=Hello%20Obsydia" class="btn btn-primary">Contact Us</a>
+          <a href="#about" class="btn btn-ghost">Learn More</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">About Obsydia</h2>
+        <p class="section-text reveal">
+          You’re likely here because something keeps tugging at you: the ticket queue that never closes, the
+          undocumented deploy, or the question about who owns that next audit. We listen first, surface what
+          matters, and move with the discipline you expect from a veteran-owned partner—checklists, after-action
+          learning, and fixes that actually stick inside your environment.
+        </p>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">Services</h2>
+        <div class="cards">
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">🧭</div>
+            <h3>Advisory & Strategy</h3>
+            <p>Start with what matters: vendor‑neutral guidance tied to your budget, risk, and timeline.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">⚙️</div>
+            <h3>Reliability & Operations</h3>
+            <p>Runbooks tightened, monitoring tuned, and on‑call steady so your team can breathe.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">☁️</div>
+            <h3>Cloud & Modernization</h3>
+            <p>Right‑sized moves that lower risk and cost without derailing what’s already shipping.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">🔗</div>
+            <h3>Integration & Automation</h3>
+            <p>Clear the swivel‑chair work and shadow spreadsheets before they become incidents.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">🛡️</div>
+            <h3>Security Foundations</h3>
+            <p>Tighten defaults, shrink blast radius, and walk into audits with evidence instead of anxiety.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tools -->
+    <section id="tools" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">Tools</h2>
+        <p class="section-text reveal">
+          This static GitHub Pages version doesn’t run backend lookups, but we still operate these tools on request.
+          Tell us what you need and we’ll run the checks and return the findings.
+        </p>
+        <div class="tools-grid">
+          <div class="tool-card reveal">
+            <h3>IP / Domain Tracker</h3>
+            <p>Map IPs and domains with geo, ASN, PTR, and WHOIS metadata.</p>
+            <a class="btn btn-primary" href="mailto:obsydiapr@gmail.com?subject=IP%20or%20Domain%20Tracker%20request&body=Share%20the%20IPs%20or%20domains%20you%20want%20us%20to%20map.">Request a run</a>
+          </div>
+          <div class="tool-card reveal">
+            <h3>Mail Hop Analyzer</h3>
+            <p>Extract hop timing, ASN/geo, and visualize the delivery path.</p>
+            <a class="btn btn-primary" href="mailto:obsydiapr@gmail.com?subject=Mail%20Hop%20Analyzer%20request&body=Attach%20headers%20or%20logs%20and%20we%E2%80%99ll%20map%20the%20route.">Request a run</a>
+          </div>
+          <div class="tool-card reveal">
+            <h3>MX Record Tool</h3>
+            <p>MX, SPF, DKIM, DMARC, WHOIS, PTR and DNS checks in one.</p>
+            <a class="btn btn-primary" href="mailto:obsydiapr@gmail.com?subject=MX%20and%20DNS%20check%20request&body=Share%20the%20domain%20and%20we%E2%80%99ll%20return%20MX%2FSPF%2FDKIM%2FDMARC%20details.">Request a run</a>
+          </div>
+          <div class="tool-card reveal">
+            <h3>Mail Metadata Analyzer</h3>
+            <p>Analyze SPF, DKIM, and DMARC from full headers.</p>
+            <a class="btn btn-primary" href="mailto:obsydiapr@gmail.com?subject=Mail%20metadata%20analysis%20request&body=Paste%20headers%20and%20we%E2%80%99ll%20analyze%20SPF%2C%20DKIM%2C%20and%20DMARC.">Request a run</a>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">Talk with Obsydia</h2>
+        <p class="section-text reveal">
+          Veteran-owned and operator-led. Tell us what’s tugging at you and we’ll respond within one business day at
+          <a href="mailto:obsydiapr@gmail.com">obsydiapr@gmail.com</a>.
+        </p>
+
+        <form id="contact-form" class="contact-form reveal" novalidate>
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" required />
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@company.com" required />
+          </div>
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="How can we help?" required></textarea>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Send Email</button>
+          </div>
+          <p class="form-note">We’ll never share your information.</p>
+          <div id="form-status" class="form-status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>Veteran-owned. © 2025 Obsydia. All rights reserved.</p>
+        
+        <div class="social">
+          <a href="https://github.com/Obsydiapr" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <span>•</span>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
+
+    <script defer src="script.js"></script>
+  </body>
+  </html>

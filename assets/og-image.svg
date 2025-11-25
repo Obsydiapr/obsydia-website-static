@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0b14"/>
+      <stop offset="100%" stop-color="#0e1220"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00e5ff"/>
+      <stop offset="100%" stop-color="#7c4dff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="250" cy="120" r="220" fill="#00e5ff" opacity="0.08"/>
+  <circle cx="980" cy="180" r="260" fill="#7c4dff" opacity="0.08"/>
+  <g transform="translate(200,130)">
+    <polygon points="180,0 315,75 315,225 180,300 45,225 45,75" fill="url(#g)" opacity="0.25"/>
+  </g>
+  <text x="200" y="380" fill="#e6ebff" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="72" font-weight="800">OBSYDIA</text>
+  <text x="200" y="440" fill="#cfd6ff" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="30">Securing Tomorrow’s Systems, Today.</text>
+  <text x="200" y="500" fill="#a7b0d9" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="22">Cybersecurity • Systems Engineering • Automation • Cloud</text>
+</svg>
+
