@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" role="img" aria-labelledby="title desc">
+  <title id="title">ATG shield mark</title>
+  <desc id="desc">An original blue shield graphic with the letters ATG.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0c2448"/>
+      <stop offset="1" stop-color="#071224"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#70c8ff"/>
+      <stop offset=".55" stop-color="#2488d8"/>
+      <stop offset="1" stop-color="#16569e"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d7f2ff"/>
+      <stop offset="1" stop-color="#388bc8"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="24" stdDeviation="24" flood-color="#020812" flood-opacity=".55"/>
+    </filter>
+  </defs>
+  <rect width="720" height="720" rx="88" fill="url(#background)"/>
+  <circle cx="360" cy="320" r="250" fill="#1a6eb4" opacity=".12"/>
+  <path
+    d="M360 92 556 168v146c0 139-78 246-196 311-118-65-196-172-196-311V168l196-76Z"
+    fill="url(#shield)"
+    stroke="url(#edge)"
+    stroke-width="18"
+    stroke-linejoin="round"
+    filter="url(#shadow)"
+  />
+  <path
+    d="M360 135 515 195v119c0 111-59 199-155 258-96-59-155-147-155-258V195l155-60Z"
+    fill="none"
+    stroke="#d9f4ff"
+    stroke-opacity=".42"
+    stroke-width="8"
+  />
+  <text
+    x="360"
+    y="390"
+    fill="#fff"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="126"
+    font-weight="800"
+    letter-spacing="5"
+    text-anchor="middle"
+  >ATG</text>
+</svg>
